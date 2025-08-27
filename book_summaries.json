@@ -1,0 +1,87 @@
+[
+  {
+    "title": "The Hobbit",
+    "summary": "Bilbo Baggins, a comfortable and adventure-free hobbit, is caught by surprise when he embarks on a dangerous mission alongside dwarves. Along the way, he faces fantastic creatures and discovers his inner courage.",
+    "themes": "courage, friendship, coming of age, adventure"
+  },
+  {
+    "title": "1984",
+    "summary": "George Orwell's novel depicts a dystopian society where the state controls everything, and free thought is a crime. Winston Smith tries to escape total surveillance and manipulation.",
+    "themes": "freedom, social control, oppression, truth"
+  },
+  {
+    "title": "The Great Gatsby",
+    "summary": "Jay Gatsby, a mysterious millionaire, dedicates his life to reconnecting with his lost love, Daisy. The story explores the illusions of the American Dream and the superficiality of wealthy society.",
+    "themes": "american dream, love, social class, illusions"
+  },
+  {
+    "title": "Harry Potter and the Sorcerer's Stone",
+    "summary": "Harry discovers that he is a wizard and goes to Hogwarts, where he learns about magic, forms deep friendships, and faces his first challenges related to his mysterious legacy.",
+    "themes": "magic, friendship, courage, self-discovery"
+  },
+  {
+    "title": "Brave New World",
+    "summary": "A futuristic society where happiness is artificially maintained and individual freedom is sacrificed for stability and order.",
+    "themes": "freedom, control, manipulation, technology, artificial happiness"
+  },
+  {
+    "title": "To Kill a Mockingbird",
+    "summary": "In a racially divided Southern town, young Scout Finch witnesses the trial of a Black man falsely accused of rape, while her father, a principled lawyer, defends him.",
+    "themes": "justice, prejudice, childhood, morality"
+  },
+  {
+    "title": "Fahrenheit 451",
+    "summary": "In a future society where books are banned, fireman Guy Montag burns them—until he starts questioning the system and seeks knowledge.",
+    "themes": "censorship, knowledge, conformity, rebellion"
+  },
+  {
+    "title": "The Catcher in the Rye",
+    "summary": "Holden Caulfield recounts a few days in New York after leaving his prep school, reflecting on alienation, innocence, and the phoniness of adulthood.",
+    "themes": "alienation, adolescence, identity, mental health"
+  },
+  {
+    "title": "Frankenstein",
+    "summary": "Victor Frankenstein creates a living being from dead matter, only to realize the consequences of playing God as the creature seeks revenge.",
+    "themes": "creation, isolation, humanity, responsibility"
+  },
+  {
+    "title": "Crime and Punishment",
+    "summary": "Raskolnikov, a poor student in St. Petersburg, commits a murder believing it's justified, but guilt and psychological torment follow.",
+    "themes": "guilt, redemption, morality, justice"
+  },
+  {
+    "title": "The Alchemist",
+    "summary": "Santiago, a shepherd boy, dreams of a treasure and journeys across the desert, discovering his personal legend and spiritual meaning.",
+    "themes": "destiny, spirituality, self-discovery, purpose"
+  },
+  {
+    "title": "Siddhartha",
+    "summary": "A young man named Siddhartha embarks on a spiritual journey to find enlightenment, exploring asceticism, wealth, and inner peace.",
+    "themes": "enlightenment, spiritual growth, self, peace"
+  },
+  {
+    "title": "The Road",
+    "summary": "A father and son travel through a post-apocalyptic landscape, relying on their bond and hope for survival in a dying world.",
+    "themes": "survival, fatherhood, hope, desolation"
+  },
+  {
+    "title": "The Confessions",
+    "summary": "Saint Augustine reflects on his youth, sins, and spiritual awakening, offering a powerful narrative of conversion and divine grace.",
+    "themes": "sin, grace, redemption, conversion, God's presence"
+  },
+  {
+    "title": "Mere Christianity",
+    "summary": "C.S. Lewis lays out the rational foundation of Christian belief, arguing for moral law, human nature, and the role of Jesus.",
+    "themes": "faith, morality, logic, Christian doctrine, free will"
+  },
+  {
+    "title": "The Cost of Discipleship",
+    "summary": "Dietrich Bonhoeffer contrasts cheap grace with true discipleship, challenging Christians to live fully committed to Christ.",
+    "themes": "discipleship, sacrifice, obedience, grace, Christian living"
+  },
+  {
+    "title": "The Brothers Karamazov",
+    "summary": "A philosophical novel exploring faith, doubt, and morality through the lives of the Karamazov brothers, culminating in a profound moral and spiritual crisis.",
+    "themes": "faith, doubt, morality, family, free will"
+  }
+]
